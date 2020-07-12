@@ -1,0 +1,3 @@
+Welcome to the Cross-script-Data-structures. wiki!
+
+This repo is for storing xml sheet(s) that will be used for the game to fetch data from, homebrew will be handled by having a script add or remove to/from the xml file(s).
